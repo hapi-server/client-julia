@@ -1,2 +1,1 @@
-# client-julia
-Link to Julia client
+See https://github.com/JuliaSpacePhysics/HAPIClient.jl
